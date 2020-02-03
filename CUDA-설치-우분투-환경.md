@@ -1,4 +1,4 @@
-참조 : https://hiseon.me/linux/ubuntu/cuda-install/
+출처 : https://hiseon.me/linux/ubuntu/cuda-install/
 
 
 1. 패키지 리스트 추가
