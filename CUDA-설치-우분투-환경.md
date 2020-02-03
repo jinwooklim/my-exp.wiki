@@ -2,6 +2,7 @@
 
 
 1. 패키지 리스트 추가
+
 현재 NVIDIA 공식 Repository에서 지원되는 배포판 종류는 우분투 16.04, 17.04, 17.10, 18.04, 18.10 등 입니다. 이 배포판에 해당되는 우분투 버전을 사용하고 계신경우, 아래의 공통 명령어로 패키지 리스트를 추가 하실 수 있습니다.
 
 먼저 아래의 명령어로 현재 사용하고 계신, 우분투 배포판 버전을 확인합니다.
@@ -20,6 +21,7 @@ $ sudo sh -c 'echo "deb http://developer.download.nvidia.com/compute/machine-lea
 $ sudo apt update
 
 2. CUDA 설치
+
 아래의 명령어로 cuda 10.0을 설치 할 수 있습니다.
 
 $ sudo apt-get install cuda-10-0
@@ -29,6 +31,7 @@ $ sudo apt-get install libcudnn7-dev
 CUDA와 cuDNN 라이브러리를 설치하면 텐서플로우를 설치할 준비가 완료된 것입니다.
 
 3. 버전 확인
+
 시스템에 설치된 CUDA 및 cuDNN 버전을 확인하기 위해서는 아래의 명령어를 실행하면 됩니다.
 먼저 CUDA의 버전을 확인 하기 위해서는 아래의 명령어를 실행합니다.
 
