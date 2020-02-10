@@ -11,7 +11,7 @@
 6. `#while os.path.exists(X_LOCK_FILE_TEMPLATE % display):`
    `#  display += 1`
 7. `def launch_session(self, x_args):`
-    `self._init_child_env()`
+    self._init_child_env()
     `self._setup_pulseaudio()`
     `self._setup_gnubby()`
     `#self._launch_x_server(x_args)`
