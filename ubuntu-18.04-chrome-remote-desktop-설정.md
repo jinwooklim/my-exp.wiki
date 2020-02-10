@@ -9,7 +9,7 @@
 4. `sudo gedit /opt/google/chrome-remote-desktop/chrome-remote-desktop`
 5. `FIRST_X_DISPLAY_NUMBER = 0`
 6. ```#while os.path.exists(X_LOCK_FILE_TEMPLATE % display):
-   #  display += 1```
+      #  display += 1```
 7. ```def launch_session(self, x_args):
     self._init_child_env()
     self._setup_pulseaudio()
