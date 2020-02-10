@@ -14,11 +14,11 @@
 
 위의 명령어로 배포판 이름이 $release 변수에 저장되게 되고, 아래의 명령어에서 해당 Repository로 추가될 수 있도록 사용됩니다. 따라서, 꼭 위의 명령어를 실행 후 아래의 명령어로 Repository를 추가합니다.
 
-`$ sudo apt install sudo gnupg`
-`$ sudo apt-key adv --fetch-keys "http://developer.download.nvidia.com/compute/cuda/repos/"$release"/x86_64/7fa2af80.pub"`
-`$ sudo sh -c 'echo "deb http://developer.download.nvidia.com/compute/cuda/repos/'$release'/x86_64 /" > /etc/apt/sources.list.d/nvidia-cuda.list'`
-`$ sudo sh -c 'echo "deb http://developer.download.nvidia.com/compute/machine-learning/repos/'$release'/x86_64 /" > /etc/apt/sources.list.d/nvidia-machine-learning.list'`
-`$ sudo apt update`
+```$ sudo apt install sudo gnupg
+$ sudo apt-key adv --fetch-keys "http://developer.download.nvidia.com/compute/cuda/repos/"$release"/x86_64/7fa2af80.pub"
+$ sudo sh -c 'echo "deb http://developer.download.nvidia.com/compute/cuda/repos/'$release'/x86_64 /" > /etc/apt/sources.list.d/nvidia-cuda.list'
+$ sudo sh -c 'echo "deb http://developer.download.nvidia.com/compute/machine-learning/repos/'$release'/x86_64 /" > /etc/apt/sources.list.d/nvidia-machine-learning.list'
+$ sudo apt update```
 
 2. CUDA 설치
 
@@ -40,16 +40,16 @@ CUDA와 cuDNN 라이브러리를 설치하면 텐서플로우를 설치할 준�
 
 그리고 시스템에 설치된 cuDNN의 버전을 확인 하기 위해서는 아래의 명령어를 사용합니다. cudnn.h 헤더 파일 없이 라이브러리 파일만 존재해도 실행에는 문제가 없습니다.
 
-`$ cat /usr/include/cudnn.h | grep -E "CUDNN_MAJOR|CUDNN_MINOR|CUDNN_PATCHLEVEL"`
-`#define CUDNN_MAJOR 7`
-`#define CUDNN_MINOR 5`
-`#define CUDNN_PATCHLEVEL 1`
-`#define CUDNN_VERSION    (CUDNN_MAJOR * 1000 + CUDNN_MINOR * 100 + CUDNN_PATCHLEVEL)`
+```$ cat /usr/include/cudnn.h | grep -E "CUDNN_MAJOR|CUDNN_MINOR|CUDNN_PATCHLEVEL"
+#define CUDNN_MAJOR 7
+#define CUDNN_MINOR 5
+#define CUDNN_PATCHLEVEL 1
+#define CUDNN_VERSION    (CUDNN_MAJOR * 1000 + CUDNN_MINOR * 100 + CUDNN_PATCHLEVEL)```
 
-`$ sudo find / -name libcudnn*.*`
-`/usr/lib/x86_64-linux-gnu/libcudnn.so.7`
-`/usr/lib/x86_64-linux-gnu/libcudnn.so.7.5.1`
-`/var/lib/dpkg/info/libcudnn7.list`
-`/var/lib/dpkg/info/libcudnn7.md5sums`
-`/var/lib/dpkg/info/libcudnn7.triggers`
-`/var/lib/dpkg/info/libcudnn7.shlibs`
+```$ sudo find / -name libcudnn*.*
+/usr/lib/x86_64-linux-gnu/libcudnn.so.7
+/usr/lib/x86_64-linux-gnu/libcudnn.so.7.5.1
+/var/lib/dpkg/info/libcudnn7.list
+/var/lib/dpkg/info/libcudnn7.md5sums
+/var/lib/dpkg/info/libcudnn7.triggers
+/var/lib/dpkg/info/libcudnn7.shlibs```
