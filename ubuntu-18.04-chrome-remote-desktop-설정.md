@@ -11,12 +11,19 @@
 6. `#while os.path.exists(X_LOCK_FILE_TEMPLATE % display):`
    `#  display += 1`
 7. `def launch_session(self, x_args):`
-    `self._init_child_env()\n`
+
+    `self._init_child_env()`
+
     `self._setup_pulseaudio()`
+
     `self._setup_gnubby()`
+
     `#self._launch_x_server(x_args)`
+
     `#self._launch_x_session()`
+
     `display = self.get_unused_display_number()`
+
     `self.child_env["DISPLAY"] = ":%d" % display`
 8. _launch_x_server() 와  _launch_x_session() 을 주석처리
 
