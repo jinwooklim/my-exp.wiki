@@ -1,5 +1,5 @@
-`$ sudo vi /etc/apt/sources.list`
+1. `$ sudo vi /etc/apt/sources.list`
 
-`%s/kr.archive.ubuntu.com/mirror.kakao.com`
+2. `%s/kr.archive.ubuntu.com/mirror.kakao.com`
 
-`$ sudo apt-get update`
+3. `$ sudo apt-get update`
