@@ -7,12 +7,12 @@ https://desiredpersona.com/install-jekyll-on-macos/
 http://dawoonjeong.com/gitpages_with_jekyll_01/  
 
 
-
 # Install Command Line Tools
 First, you need to install the command-line tools to be able to compile native extensions, open a terminal and run:
 ```
 xcode-select --install
 ```
+
 
 # Install Ruby
 Jekyll requires Ruby > 2.4.0. macOS Catalina 10.15 comes with ruby 2.6.3, so you’re fine. If you’re running a previous macOS system, you’ll have to install a newer version of Ruby.
@@ -20,7 +20,6 @@ Jekyll requires Ruby > 2.4.0. macOS Catalina 10.15 comes with ruby 2.6.3, so you
 To run the latest Ruby version you need to install it through Homebrew.
 ```# Install Homebrew
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"  
-
 brew install ruby
 ```
 
@@ -33,7 +32,6 @@ Then relaunch your terminal and check your updated Ruby setup:
 ```
 which ruby
 # /usr/local/opt/ruby/bin/ruby  
-
 ruby -v
 ruby 2.6.3p62 (2019-04-16 revision 67580)
 ```
@@ -47,7 +45,7 @@ People often use rbenv to manage multiple Ruby versions. This is very useful whe
 # Install rbenv and ruby-build
 brew install rbenv
 ```
-```
+
 .bash_profile (혹은 사용하는 터미널의 초기 환경 설정 파일 .zshrc)에 아래 명령어를 추가합니다.
 ```
 eval '"$(rbenv init -)"' >> ~/.zshrc
