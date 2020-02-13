@@ -44,7 +44,6 @@ rbenv init
 
 6.
 ```
-# Check your install
 curl -fsSL https://github.com/rbenv/rbenv-installer/raw/master/bin/rbenv-doctor | bash
 ```
 
