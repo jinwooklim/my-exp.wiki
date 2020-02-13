@@ -8,7 +8,7 @@ http://dawoonjeong.com/gitpages_with_jekyll_01/
 https://medium.com/@hisa_py/jekyll-with-asdf-ruby-fix-ruby-ffi-loaderror-on-macos-high-sierra-c302f0567e9b  
 
 
-1. Install Command Line Tools
+1.
 ```
 xcode-select --install
 ```
