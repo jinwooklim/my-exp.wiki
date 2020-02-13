@@ -1,7 +1,8 @@
 Reference:  
 https://jekyllrb.com/docs/installation/macos/  
 https://jetalog.net/85  
-https://zoomkoding.github.io/gitblog/2019/08/18/git-blog-2.html   
+https://zoomkoding.github.io/gitblog/2019/08/18/git-blog-2.html  
+https://desiredpersona.com/install-jekyll-on-macos/  
 
 
 # Install Command Line Tools
