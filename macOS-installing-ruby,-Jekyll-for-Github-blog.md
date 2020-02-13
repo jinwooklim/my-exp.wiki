@@ -5,6 +5,7 @@ https://jetalog.net/85
 https://zoomkoding.github.io/gitblog/2019/08/18/git-blog-2.html  
 https://desiredpersona.com/install-jekyll-on-macos/  
 http://dawoonjeong.com/gitpages_with_jekyll_01/  
+https://medium.com/@hisa_py/jekyll-with-asdf-ruby-fix-ruby-ffi-loaderror-on-macos-high-sierra-c302f0567e9b  
 
 
 # Install Command Line Tools
