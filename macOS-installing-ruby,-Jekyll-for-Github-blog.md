@@ -1,6 +1,6 @@
 Reference : 
-https://jekyllrb.com/docs/installation/macos/
-https://jetalog.net/85
+https://jekyllrb.com/docs/installation/macos/  
+https://jetalog.net/85  
 
 
 # Install Command Line Tools
@@ -85,4 +85,17 @@ Because of SIP Protections in Mojave, you must run:
 ```
 sudo gem install bundler
 sudo gem install -n /usr/local/bin/ jekyll
+```
+  
+  
+.bash_profile (혹은 사용하는 터미널의 초기 환경 설정 파일)에 아래 명령어를 추가합니다.
+```
+eval "$(rbenv init -)"
+```
+  
+Ruby 버전 변경
+아래 명령어를 이용해 원하는 버전을 지정할 수 있습니다.
+```
+$ rbenv global 2.4.4 # 시스템 전역의 버전을 지정합니다.
+$ rbenv local 2.3.2  # 현재 디렉토리에서 사용할 버전을 특정합니다.
 ```
