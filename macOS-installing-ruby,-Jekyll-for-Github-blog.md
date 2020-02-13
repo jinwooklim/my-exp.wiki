@@ -46,8 +46,9 @@ People often use rbenv to manage multiple Ruby versions. This is very useful whe
 
 # Install rbenv and ruby-build
 brew install rbenv
-
-.bash_profile (혹은 사용하는 터미널의 초기 환경 설정 파일)에 아래 명령어를 추가합니다.
+```
+```
+.bash_profile (혹은 사용하는 터미널의 초기 환경 설정 파일 .zshrc)에 아래 명령어를 추가합니다.
 ```
 eval '"$(rbenv init -)"' >> ~/.zshrc
 ```  
