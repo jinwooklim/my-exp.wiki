@@ -1,4 +1,7 @@
-Reference : https://jekyllrb.com/docs/installation/macos/
+Reference : 
+https://jekyllrb.com/docs/installation/macos/
+https://jetalog.net/85
+
 
 # Install Command Line Tools
 First, you need to install the command-line tools to be able to compile native extensions, open a terminal and run:
