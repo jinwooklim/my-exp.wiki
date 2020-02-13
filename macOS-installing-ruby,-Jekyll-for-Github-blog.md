@@ -1,9 +1,13 @@
 Reference : https://jekyllrb.com/docs/installation/macos/
 
+# ### Install Command Line Tools
+First, you need to install the command-line tools to be able to compile native extensions, open a terminal and run:
 ```
 xcode-select --install
 ```
 
+# Install Ruby
+Jekyll requires Ruby > 2.4.0. macOS Catalina 10.15 comes with ruby 2.6.3, so you’re fine. If you’re running a previous macOS system, you’ll have to install a newer version of Ruby.
 ```# Install Homebrew
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"  
 
