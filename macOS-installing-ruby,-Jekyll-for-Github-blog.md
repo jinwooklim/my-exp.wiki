@@ -5,7 +5,8 @@ xcode-select --install
 ```
 
 ```# Install Homebrew
-/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"  
+
 brew install ruby
 ```
 
@@ -19,4 +20,48 @@ which ruby
 
 ruby -v
 ruby 2.6.3p62 (2019-04-16 revision 67580)
+```
+
+```
+# Install Homebrew
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+
+# Install rbenv and ruby-build
+brew install rbenv
+
+# Setup rbenv integration to your shell
+rbenv init
+
+# Check your install
+curl -fsSL https://github.com/rbenv/rbenv-installer/raw/master/bin/rbenv-doctor | bash
+```
+
+```
+rbenv install 2.6.3
+rbenv global 2.6.3
+ruby -v
+ruby 2.6.3p62 (2019-04-16 revision 67580)
+```
+
+```
+gem install --user-install bundler jekyll
+```
+
+```
+ruby -v
+ruby 2.6.3p62 (2019-04-16 revision 67580)
+```
+
+```
+#export PATH=$HOME/.gem/ruby/X.X.0/bin:$PATH
+export PATH=$HOME/.gem/ruby/2.6.0/bin:$PATH
+```
+
+```
+gem env
+```
+
+```
+sudo gem install bundler
+sudo gem install -n /usr/local/bin/ jekyll
 ```
