@@ -56,9 +56,11 @@ eval '"$(rbenv init -)"' >> ~/.zshrc
 rbenv init
 ```
 
+```
 # Check your install
 curl -fsSL https://github.com/rbenv/rbenv-installer/raw/master/bin/rbenv-doctor | bash
 ```
+
 Restart your terminal for changes to take effect. Now you can install the Ruby version of our choice, let’s go with current latest stable Ruby:
 ```
 rbenv install 2.6.3
@@ -75,10 +77,12 @@ Now all that is left is installing Bundler and Jekyll.
 gem install --user-install bundler jekyll
 ```
 and then get your Ruby version using
+
 ```
 ruby -v
 ruby 2.6.3p62 (2019-04-16 revision 67580)
 ```
+
 Then append your path file with the following, replacing the X.X with the first two digits of your Ruby version.
 ```
 #export PATH=$HOME/.gem/ruby/X.X.0/bin:$PATH
