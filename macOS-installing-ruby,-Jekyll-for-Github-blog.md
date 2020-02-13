@@ -19,11 +19,6 @@ To run the latest Ruby version you need to install it through Homebrew.
 
 brew install ruby
 ```
-# Ruby 초기설정
-.bash_profile (혹은 사용하는 터미널의 초기 환경 설정 파일)에 아래 명령어를 추가합니다.
-```
-eval "$(rbenv init -)"
-```  
 
 Add the brew ruby path to your shell config :
 ```
@@ -94,7 +89,11 @@ sudo gem install -n /usr/local/bin/ jekyll
 ```  
   
 
-
+# Ruby 초기설정
+.bash_profile (혹은 사용하는 터미널의 초기 환경 설정 파일)에 아래 명령어를 추가합니다.
+```
+eval "$(rbenv init -)"
+```  
 
 # Ruby 버전 변경
 아래 명령어를 이용해 원하는 버전을 지정할 수 있습니다.
