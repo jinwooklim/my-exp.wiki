@@ -47,6 +47,11 @@ People often use rbenv to manage multiple Ruby versions. This is very useful whe
 # Install rbenv and ruby-build
 brew install rbenv
 
+.bash_profile (혹은 사용하는 터미널의 초기 환경 설정 파일)에 아래 명령어를 추가합니다.
+```
+eval '"$(rbenv init -)"' >> ~/.zshrc
+```  
+
 # Setup rbenv integration to your shell
 rbenv init
 
@@ -56,6 +61,7 @@ curl -fsSL https://github.com/rbenv/rbenv-installer/raw/master/bin/rbenv-doctor 
 Restart your terminal for changes to take effect. Now you can install the Ruby version of our choice, let’s go with current latest stable Ruby:
 ```
 rbenv install 2.6.3
+rbenv rehash
 rbenv global 2.6.3
 ruby -v
 ruby 2.6.3p62 (2019-04-16 revision 67580)
@@ -90,13 +96,6 @@ Because of SIP Protections in Mojave, you must run:
 ```
 sudo gem install bundler
 sudo gem install -n /usr/local/bin/ jekyll
-```  
-  
-
-# Ruby 초기설정
-.bash_profile (혹은 사용하는 터미널의 초기 환경 설정 파일)에 아래 명령어를 추가합니다.
-```
-eval "$(rbenv init -)"
 ```  
 
 # Ruby 버전 변경
