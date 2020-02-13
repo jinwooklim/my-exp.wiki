@@ -75,7 +75,8 @@ ruby 2.6.3p62 (2019-04-16 revision 67580)
 Now all that is left is installing Bundler and Jekyll.
 ## Local Install
 ```
-gem install --user-install bundler jekyll
+gem install --user-install bundler jekyll  
+gem install --user-install ffi
 ```
 and then get your Ruby version using
 
