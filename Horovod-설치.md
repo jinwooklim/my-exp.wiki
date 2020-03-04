@@ -3,6 +3,7 @@ http://solarisailab.com/archives/2627
 https://github.com/horovod/horovod  
 https://samishappy.tistory.com/25  
 http://lsi.ugr.es/jmantas/pdp/ayuda/datos/instalaciones/Install_OpenMPI_en.pdf  
+https://lambdalabs.com/blog/horovod-keras-for-multi-gpu-training/  
 
 ### OpenMPI설치
 1. `https://www.open-mpi.org/software/ompi/v4.0/`   
