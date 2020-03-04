@@ -32,7 +32,7 @@ The normal thing to do would be to select the next directory “/home/'user'/.op
 Note: If you are using the network repository, the following command will upgrade CUDA to the latest version.  
 1. `sudo apt install libnccl2 libnccl-dev`  
 OR, If you prefer to keep an older version of CUDA, specify a specific version, for example:  
-`sudo apt install libnccl2=2.5.6-1+cuda10.0 libnccl-dev=2.5.6-1+cuda10.0`  
+`sudo apt install libnccl2=2.5.6-1+cuda10.0 libnccl-dev=2.5.6-1+cuda10.0` # CUDA 10.0으로 설정  
 
 ### Horovod 설치
 1. `pip install --no-cache-dir horovod`  
