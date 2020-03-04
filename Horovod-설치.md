@@ -12,7 +12,7 @@ http://lsi.ugr.es/jmantas/pdp/ayuda/datos/instalaciones/Install_OpenMPI_en.pdf
 It is necessary to add on the prefix the installation directory we want to use for OpenMPI.  
 The normal thing to do would be to select the next directory “/home/'user'/.openmpi”.  
 5. Install  
-5-1. `NPROCS=grep -c processor /proc/cpuinfo`  
+5-1. ```NPROCS=`grep -c processor /proc/cpuinfo`;```  
 5-2. `make -j $NPROCS all` # for parallel compile  
 5-3. `make install`  
 6. Environment setting  
