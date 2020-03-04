@@ -33,6 +33,8 @@ Note: If you are using the network repository, the following command will upgrad
 1. `sudo apt install libnccl2 libnccl-dev`  
 OR, If you prefer to keep an older version of CUDA, specify a specific version, for example:  
 `sudo apt install libnccl2=2.5.6-1+cuda10.0 libnccl-dev=2.5.6-1+cuda10.0` # CUDA 10.0으로 설정  
+2. `echo 'export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/lib/x86_64-linux-gnu' >> ~/.bashrc`  
+3. `source ~/.bashrc`  
 
 ### Horovod 설치
 1. `pip install --no-cache-dir horovod`  
