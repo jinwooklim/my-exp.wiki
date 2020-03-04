@@ -7,11 +7,17 @@ http://lsi.ugr.es/jmantas/pdp/ayuda/datos/instalaciones/Install_OpenMPI_en.pdf
 ### 설치
 1. `https://www.open-mpi.org/software/ompi/v4.0/`   
 2. Download and Extract 'openmpi-4.0.2.tar.gz'  
-3. `cd ./openmpi-4.0.2.tar.gz`
-4. `./configure --prefix=/usr/local`  
+3. `cd ./openmpi-4.0.2.tar.gz`   
+4. `./configure --prefix=/home/$USER/.openmpi`  
 It is necessary to add on the prefix the installation directory we want to use for OpenMPI.  
 The normal thing to do would be to select the next directory “/home/'user'/.openmpi”.  
-5. `make all install`
+5. Install  
+5-1. `NPROCS=grep -c processor /proc/cpuinfo`  
+5-2. `make -j $NPROCS all` # for parallel compile  
+5-3. `make install`  
+6. Environment setting  
+6-1. `echo export PATH="$PATH:/home/$USER/.openmpi/bin" >> /home/$USER/.bashrc`  
+6-2. `echo export LD_LIBRARY_PATH="$LD_LIBRARY_PATH:/home/$USER/.openmpi/lib/" >> /home/$USER/.bashrc`  
 
 ### 설치완료 확인
 1. `$ mpirun`
