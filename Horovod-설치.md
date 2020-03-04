@@ -4,7 +4,7 @@ https://github.com/horovod/horovod
 https://samishappy.tistory.com/25  
 http://lsi.ugr.es/jmantas/pdp/ayuda/datos/instalaciones/Install_OpenMPI_en.pdf  
 
-### 설치
+### OpenMPI설치
 1. `https://www.open-mpi.org/software/ompi/v4.0/`   
 2. Download and Extract 'openmpi-4.0.2.tar.gz'  
 3. `cd ./openmpi-4.0.2.tar.gz`   
@@ -19,5 +19,17 @@ The normal thing to do would be to select the next directory “/home/'user'/.op
 6-1. `echo export PATH="$PATH:/home/$USER/.openmpi/bin" >> /home/$USER/.bashrc`  
 6-2. `echo export LD_LIBRARY_PATH="$LD_LIBRARY_PATH:/home/$USER/.openmpi/lib/" >> /home/$USER/.bashrc`  
 
-### 설치완료 확인
+### OpenMPI 설치완료 확인
 1. `$ mpirun`
+
+### Tensorflow - Horovod 연동전 사전작업
+1. `(optional) conda install gxx_linux-64` # conda 환경필수  
+2. `pip install tensorflow`  
+
+### NCCL 설치
+참조 : https://docs.nvidia.com/deeplearning/sdk/nccl-install-guide/index.html  
+Note: If you are using the network repository, the following command will upgrade CUDA to the latest version.  
+1. `sudo apt install libnccl2 libnccl-dev`  
+OR, If you prefer to keep an older version of CUDA, specify a specific version, for example:  
+`sudo apt install libnccl2=2.4.8-1+cuda10.0 libnccl-dev=2.4.8-1+cuda10.0`  
+
