@@ -1,5 +1,6 @@
 참조  
 http://solarisailab.com/archives/2627  
+https://github.com/horovod/horovod  
 
 ### 설치
 1. `https://www.open-mpi.org/software/ompi/v4.0/`   
