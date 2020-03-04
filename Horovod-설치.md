@@ -33,3 +33,5 @@ Note: If you are using the network repository, the following command will upgrad
 OR, If you prefer to keep an older version of CUDA, specify a specific version, for example:  
 `sudo apt install libnccl2=2.4.8-1+cuda10.0 libnccl-dev=2.4.8-1+cuda10.0`  
 
+### Horovod 설치
+1. `pip install --no-cache-dir horovod`  
