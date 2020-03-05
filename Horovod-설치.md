@@ -17,8 +17,8 @@ The normal thing to do would be to select the next directory “/home/'user'/.op
 5-2. `make -j $NPROCS all` # for parallel compile  
 5-3. `make install`  
 6. Environment setting  
-6-1. `echo export PATH="$PATH:/home/$USER/.openmpi/bin" >> /home/$USER/.bashrc`  
-6-2. `echo export LD_LIBRARY_PATH="$LD_LIBRARY_PATH:/home/$USER/.openmpi/lib/" >> /home/$USER/.bashrc`  
+6-1. `echo 'export PATH="$PATH:/home/$USER/.openmpi/bin" >> /home/$USER/.bashrc'`  
+6-2. `echo 'export LD_LIBRARY_PATH="$LD_LIBRARY_PATH:/home/$USER/.openmpi/lib/" >> /home/$USER/.bashrc'`  
 
 ### OpenMPI 설치완료 확인
 1. `$ mpirun`
@@ -32,8 +32,9 @@ via the "-np" argument.
 ```
 
 ### Tensorflow - Horovod 연동전 사전작업
-1. `(optional) conda install gxx_linux-64` # conda 환경필수 
-2. `pip install tensorflow`  
+1. `(optional) conda install gxx_linux-64` # conda 환경에서는 필수  
+2. `gcc -v` # gcc version > 4.9  
+3. `pip install tensorflow`  
 
 ### NCCL 설치
 참조 : https://docs.nvidia.com/deeplearning/sdk/nccl-install-guide/index.html  
