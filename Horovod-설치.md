@@ -22,10 +22,18 @@ The normal thing to do would be to select the next directory “/home/'user'/.op
 
 ### OpenMPI 설치완료 확인
 1. `$ mpirun`
+```
+--------------------------------------------------------------------------
+mpirun could not find anything to do.
+
+It is possible that you forgot to specify how many processes to run
+via the "-np" argument.
+--------------------------------------------------------------------------
+```
 
 ### Tensorflow - Horovod 연동전 사전작업
-1. `(optional) conda install gxx_linux-64` # conda 환경필수  
-2. `pip install tensorflow`  
+1. `pip install tensorflow`  
+2. `(optional) conda install gxx_linux-64` # conda 환경필수  
 
 ### NCCL 설치
 참조 : https://docs.nvidia.com/deeplearning/sdk/nccl-install-guide/index.html  
@@ -37,5 +45,5 @@ OR, If you prefer to keep an older version of CUDA, specify a specific version, 
 3. `source ~/.bashrc`  
 
 ### Horovod 설치
-1. `pip install --no-cache-dir horovod`  
-OR, `HOROVOD_NCCL_HOME=/usr/lib/x86_64-linux-gnu HOROVOD_GPU_ALLREDUCE=NCCL HOROVOD_WITH_TENSORFLOW=1 HOROVOD_WITHOUT_PYTORCH=1 HOROVOD_WITHOUT_MXNET=1 pip install --no-cache-dir horovod`  
+1. `sudo dpkg-query -L libnccl-dev` # 위치 확인  
+2. `HOROVOD_NCCL_HOME=/usr/lib/x86_64-linux-gnu HOROVOD_GPU_ALLREDUCE=NCCL HOROVOD_WITH_TENSORFLOW=1 HOROVOD_WITHOUT_PYTORCH=1 HOROVOD_WITHOUT_MXNET=1 pip install --no-cache-dir horovod`  
