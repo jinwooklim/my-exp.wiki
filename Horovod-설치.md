@@ -4,6 +4,7 @@ https://github.com/horovod/horovod
 https://samishappy.tistory.com/25  
 http://lsi.ugr.es/jmantas/pdp/ayuda/datos/instalaciones/Install_OpenMPI_en.pdf  
 https://lambdalabs.com/blog/horovod-keras-for-multi-gpu-training/  
+https://github.com/horovod/horovod/blob/master/examples/tensorflow_mnist.py  
 
 ### OpenMPI설치
 1. `https://www.open-mpi.org/software/ompi/v4.0/`   
@@ -52,8 +53,8 @@ OR, If you prefer to keep an older version of CUDA, specify a specific version, 
 /usr/include/
 ```
 2. `HOROVOD_NCCL_HOME=/usr/lib/x86_64-linux-gnu HOROVOD_GPU_ALLREDUCE=NCCL HOROVOD_WITH_TENSORFLOW=1 HOROVOD_WITHOUT_PYTORCH=1 HOROVOD_WITHOUT_MXNET=1 pip install --no-cache-dir horovod`  
-2-1. Anaconda 환경에서는 아래로 하니까 되는듯 ?  
+2-1. 아래로 하니까 됨.
 `HOROVOD_NCCL_HOME=/usr/lib/x86_64-linux-gnu HOROVOD_WITH_TENSORFLOW=1 HOROVOD_WITHOUT_PYTORCH=1 HOROVOD_WITHOUT_MXNET=1 pip install --no-cache-dir horovod` 
 
 ### Tensorflow with Horovod  
-1. `horovodrun -np 2 -H localhost:2 python tensorflow_mnist.py`  
+1. `horovodrun -np 4 -H localhost:4 python tensorflow_mnist.py`  
