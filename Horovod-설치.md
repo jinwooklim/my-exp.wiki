@@ -32,8 +32,8 @@ via the "-np" argument.
 ```
 
 ### Tensorflow - Horovod 연동전 사전작업
-1. `pip install tensorflow`  
-2. `(optional) conda install gxx_linux-64` # conda 환경필수  
+1. `(optional) conda install gxx_linux-64` # conda 환경필수 
+2. `pip install tensorflow`  
 
 ### NCCL 설치
 참조 : https://docs.nvidia.com/deeplearning/sdk/nccl-install-guide/index.html  
