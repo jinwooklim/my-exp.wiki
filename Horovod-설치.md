@@ -17,8 +17,8 @@ The normal thing to do would be to select the next directory “/home/'user'/.op
 5-2. `make -j $NPROCS all` # for parallel compile  
 5-3. `make install`  
 6. Environment setting  
-6-1. `echo 'export PATH="$PATH:/home/$USER/.openmpi/bin" >> /home/$USER/.bashrc'`  
-6-2. `echo 'export LD_LIBRARY_PATH="$LD_LIBRARY_PATH:/home/$USER/.openmpi/lib/" >> /home/$USER/.bashrc'`  
+6-1. `echo 'export PATH=$PATH:/home/$USER/.openmpi/bin' >> /home/$USER/.bashrc`  
+6-2. `echo 'export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/home/$USER/.openmpi/lib/' >> /home/$USER/.bashrc`  
 
 ### OpenMPI 설치완료 확인
 1. `$ mpirun`
