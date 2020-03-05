@@ -46,4 +46,8 @@ OR, If you prefer to keep an older version of CUDA, specify a specific version, 
 
 ### Horovod 설치
 1. `sudo dpkg-query -L libnccl-dev` # 위치 확인  
+```
+/usr/lib/x86_64-linux-gnu/
+/usr/include/
+```
 2. `HOROVOD_NCCL_HOME=/usr/lib/x86_64-linux-gnu HOROVOD_GPU_ALLREDUCE=NCCL HOROVOD_WITH_TENSORFLOW=1 HOROVOD_WITHOUT_PYTORCH=1 HOROVOD_WITHOUT_MXNET=1 pip install --no-cache-dir horovod`  
