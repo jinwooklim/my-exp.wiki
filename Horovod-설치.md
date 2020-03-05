@@ -34,7 +34,7 @@ via the "-np" argument.
 ### Tensorflow - Horovod 연동전 사전작업
 1. `(optional) conda install gxx_linux-64` # conda 환경에서는 필수  
 2. `gcc -v` # gcc version > 4.9  
-3. `pip install tensorflow`  
+3. `pip install tensorflow` # 1.13 버전으로 가정  
 
 ### NCCL 설치
 참조 : https://docs.nvidia.com/deeplearning/sdk/nccl-install-guide/index.html  
@@ -52,8 +52,8 @@ OR, If you prefer to keep an older version of CUDA, specify a specific version, 
 /usr/include/
 ```
 2. `HOROVOD_NCCL_HOME=/usr/lib/x86_64-linux-gnu HOROVOD_GPU_ALLREDUCE=NCCL HOROVOD_WITH_TENSORFLOW=1 HOROVOD_WITHOUT_PYTORCH=1 HOROVOD_WITHOUT_MXNET=1 pip install --no-cache-dir horovod`  
-2-1. Tensorflow 버전이 1  
-`HOROVOD_WITH_TENSORFLOW=1 pip install`  
+2-1. Anaconda 환경에서는 아래로 하니까 되는듯 ?  
+`HOROVOD_NCCL_HOME=/usr/lib/x86_64-linux-gnu HOROVOD_WITH_TENSORFLOW=1 HOROVOD_WITHOUT_PYTORCH=1 HOROVOD_WITHOUT_MXNET=1 pip install --no-cache-dir horovod` 
 
 ### Tensorflow with Horovod  
 1. `horovodrun -np 2 -H localhost:2 python tensorflow_mnist.py`  
