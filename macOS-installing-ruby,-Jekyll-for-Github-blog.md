@@ -75,3 +75,10 @@ ruby 2.6.3p62 (2019-04-16 revision 67580)
 #export PATH=$HOME/.gem/ruby/X.X.0/bin:$PATH
 export PATH=$HOME/.gem/ruby/2.6.0/bin:$PATH >> ~/.zshrc
 ```
+
+11.  
+My.github.io 폴더로 이동하고  
+```
+bundle  
+bundle exec jekyll serve  
+```
