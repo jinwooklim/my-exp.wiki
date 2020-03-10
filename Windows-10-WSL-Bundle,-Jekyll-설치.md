@@ -1,3 +1,6 @@
+참조 :   
+https://nafees.net/2019-12-02/First-post  
+  
 1. WSL 켜기  
 
 2. Install ruby 2.6.x
