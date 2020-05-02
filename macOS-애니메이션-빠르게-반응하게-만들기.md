@@ -1,6 +1,6 @@
-참조 : https://macnews.tistory.com/767
-On : 최적화
-Off : 원래대로 복구
+참조 : https://macnews.tistory.com/767  
+On : 최적화  
+Off : 원래대로 복구  
 
 ### Quick Look
 * On  
