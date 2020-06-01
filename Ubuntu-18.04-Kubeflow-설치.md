@@ -25,7 +25,7 @@
 
 ### Kubeflow 설치
 
-1. minikube start --cpus 4 --memory 4096
+1. minikube start --cpus 4 --memory 4096 # minikube 시작
 2. cd ~/Downloads
 3. wget https://github.com/kubeflow/kfctl/releases/download/v1.0.1/kfctl_v1.0.1-0-gf3edb9b_linux.tar.gz tar -xvf kfctl_v1.0.1-0-gf3edb9b_linux.tar.gz
 4. export PATH=$PATH:/home/USER/mlpipe
@@ -43,4 +43,5 @@
 15. kubectl -n kubeflow get all # Status가 ConatainerCreating 에서 모두 Running이 될 때 까지 기다리면 됨
 16. export NAMESPACE=istio-system
 17. kubectl port-forward -n ${NAMESPACE} svc/istio-ingressgateway 8080:80 # 쿠버네티스 환경에 접속하기 위한 네트워크 환경 설정
+18. minikube stop # minikube 정지
 
