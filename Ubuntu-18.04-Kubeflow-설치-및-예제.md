@@ -49,7 +49,7 @@
 
 
 
-### Miniconda 환경에서의 설치
+### Miniconda 환경에서의 Kubeflow Pipelines SDK 설치
 
 1. ```bash
    pip install kfp --upgrade --user
