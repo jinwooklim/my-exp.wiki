@@ -10,8 +10,8 @@
 
 
 # WSL2 CUDA
-1. https://developer.nvidia.com/cuda/wsl 들어가서 driver 설치
-구조 참조 : https://devblogs.microsoft.com/directx/directx-heart-linux/
+1. https://developer.nvidia.com/cuda/wsl 들어가서 driver 설치  
+구조 참조 : https://devblogs.microsoft.com/directx/directx-heart-linux/  
 설치 참조 : https://muritzy.tistory.com/2409
 
 
