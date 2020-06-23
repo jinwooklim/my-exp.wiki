@@ -7,12 +7,13 @@
 6. Mircosoft Store에서 linux 배포판 설치 및 user 설정
 7. powershell에서 wsl -l -v로 wsl2로 설치되었는지 확인
 8. 사용 !
-  
-  
+
 
 # WSL2 CUDA
 1. https://developer.nvidia.com/cuda/wsl 들어가서 driver 설치
 구조 참조 : https://devblogs.microsoft.com/directx/directx-heart-linux/
+설치 참조 : https://muritzy.tistory.com/2409
+
 
 # 기타 Tip
 JetBrain 계열 terminal 을 wsl 로 적용하는법  
