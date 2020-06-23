@@ -7,5 +7,7 @@
 7. powershell에서 wsl -l -v로 wsl2로 설치되었는지 확인
 8. 사용 !
 
+&nbsp;
+&nbsp;
 WSL2 CUDA
 1. https://developer.nvidia.com/cuda/wsl
