@@ -15,6 +15,6 @@
 구조 참조 : https://devblogs.microsoft.com/directx/directx-heart-linux/
 
 # 기타 Tip
-JetBrain 계열 terminal 을 wsl 로 적용하시는 방법
-Settings>Tools>Terminal
-Application Settings 의 Shell path를 C:\Windows\System32\wsl.exe 로 지정
+JetBrain 계열 terminal 을 wsl 로 적용하는법  
+Settings>Tools>Terminal  
+Application Settings 의 Shell path를 C:\Windows\System32\wsl.exe 로 지정  
