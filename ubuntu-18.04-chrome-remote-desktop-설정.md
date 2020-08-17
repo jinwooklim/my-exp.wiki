@@ -1,18 +1,25 @@
-출처 : https://blog.naver.com/hdh7485/221444142342
+출처 : https://blog.naver.com/hdh7485/221444142342  
 
-1. `sudo usermod -a -G chrome-remote-desktop 계정이름`
+## Install
+1. `wget https://dl.google.com/linux/direct/chrome-remote-desktop_current_amd64.deb`
+2. `sudo apt install ~/Downloads/chrome-remote-desktop_current_amd64.deb`  
 
-2. `/opt/google/chrome-remote-desktop/chrome-remote-desktop --stop`
+## Add remote group
+3. `sudo usermod -a -G chrome-remote-desktop $USER`  
+4. `sudo reboot`  
 
-3. `sudo cp /opt/google/chrome-remote-desktop/chrome-remote-desktop /opt/google/chrome-remote-desktop/chrome-remote-desktop.orig`
+## Revision chrome-remote-desktop code
+5. `/opt/google/chrome-remote-desktop/chrome-remote-desktop --stop`
 
-4. `sudo gedit /opt/google/chrome-remote-desktop/chrome-remote-desktop`
-5. `FIRST_X_DISPLAY_NUMBER = 0`
-6. ```{.python}
+6. `sudo cp /opt/google/chrome-remote-desktop/chrome-remote-desktop /opt/google/chrome-remote-desktop/chrome-remote-desktop.orig`
+
+7. `sudo gedit /opt/google/chrome-remote-desktop/chrome-remote-desktop`
+8. `FIRST_X_DISPLAY_NUMBER = 0`
+9. ```{.python}
       #while os.path.exists(X_LOCK_FILE_TEMPLATE % display):
       #  display += 1
    ```
-7. ```{.python}
+10. ```{.python}
     def launch_session(self, x_args):
       self._init_child_env()
       self._setup_pulseaudio()
@@ -22,6 +29,7 @@
       display = self.get_unused_display_number()
       self.child_env["DISPLAY"] = ":%d" % display
    ```
-8. _launch_x_server() 와  _launch_x_session() 을 주석처리
+11. _launch_x_server() 와  _launch_x_session() 을 주석처리
 
-9. `/opt/google/chrome-remote-desktop/chrome-remote-desktop --start`
+## Restart
+12. `/opt/google/chrome-remote-desktop/chrome-remote-desktop --start`
