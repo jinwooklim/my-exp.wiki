@@ -1,3 +1,5 @@
+/opt/google/chrome-remote-desktop/chrome-remote-desktop  
+
 ```
 #!/usr/bin/python2
 # Copyright (c) 2012 The Chromium Authors. All rights reserved.
