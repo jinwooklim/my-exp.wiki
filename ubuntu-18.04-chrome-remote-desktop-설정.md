@@ -2,7 +2,9 @@
 
 ## Install
 1. `wget https://dl.google.com/linux/direct/chrome-remote-desktop_current_amd64.deb`  
-2. `sudo apt install ~/Downloads/chrome-remote-desktop_current_amd64.deb`  
+2. `sudo dpkg -i ~/Downloads/chrome-remote-desktop_current_amd64.deb`  
+   or  
+   `sudo apt install chrome-remote-desktop`  
 
 ## Add remote group
 3. `sudo usermod -a -G chrome-remote-desktop $USER`  
