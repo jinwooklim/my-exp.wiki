@@ -1,5 +1,7 @@
 # * Automatic
 https://gist.github.com/tonylambiris/d9b37f224b166a823eb8115911114019  
+페이지 (2)로 이동  
+[https://github.com/jinwooklim/my-exp/wiki/ubuntu-18.04-chrome-remote-desktop-%EC%84%A4%EC%A0%95-(2)](https://github.com/jinwooklim/my-exp/wiki/ubuntu-18.04-chrome-remote-desktop-%EC%84%A4%EC%A0%95-(2))
 
 # * Manual
 출처 : https://blog.naver.com/hdh7485/221444142342  
