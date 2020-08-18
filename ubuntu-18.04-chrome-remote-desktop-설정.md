@@ -1,7 +1,7 @@
 출처 : https://blog.naver.com/hdh7485/221444142342  
 
 ## Install
-1. `wget https://dl.google.com/linux/direct/chrome-remote-desktop_current_amd64.deb`
+1. `wget https://dl.google.com/linux/direct/chrome-remote-desktop_current_amd64.deb`  
 2. `sudo apt install ~/Downloads/chrome-remote-desktop_current_amd64.deb`  
 
 ## Add remote group
@@ -9,12 +9,12 @@
 4. `sudo reboot`  
 
 ## Revision chrome-remote-desktop code
-5. `/opt/google/chrome-remote-desktop/chrome-remote-desktop --stop`
+5. `/opt/google/chrome-remote-desktop/chrome-remote-desktop --stop`  
 
-6. `sudo cp /opt/google/chrome-remote-desktop/chrome-remote-desktop /opt/google/chrome-remote-desktop/chrome-remote-desktop.orig`
+6. `sudo cp /opt/google/chrome-remote-desktop/chrome-remote-desktop /opt/google/chrome-remote-desktop/chrome-remote-desktop.orig`  
 
-7. `sudo gedit /opt/google/chrome-remote-desktop/chrome-remote-desktop`
-8. `FIRST_X_DISPLAY_NUMBER = 0`
+7. `sudo gedit /opt/google/chrome-remote-desktop/chrome-remote-desktop`  
+8. `FIRST_X_DISPLAY_NUMBER = 0`  
 9. ```{.python}
       #while os.path.exists(X_LOCK_FILE_TEMPLATE % display):
       #  display += 1
@@ -28,8 +28,8 @@
       #self._launch_x_session()
       display = self.get_unused_display_number()
       self.child_env["DISPLAY"] = ":%d" % display
-   ```
-11. _launch_x_server() 와  _launch_x_session() 을 주석처리
+    ```
+11. _launch_x_server() 와  _launch_x_session() 을 주석처리  
 
-## Restart
-12. `/opt/google/chrome-remote-desktop/chrome-remote-desktop --start`
+## Restart  
+12. `/opt/google/chrome-remote-desktop/chrome-remote-desktop --start  `
