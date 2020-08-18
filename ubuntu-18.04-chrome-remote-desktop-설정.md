@@ -1,3 +1,7 @@
+# * Automatic
+https://gist.github.com/tonylambiris/d9b37f224b166a823eb8115911114019  
+
+# * Manual
 출처 : https://blog.naver.com/hdh7485/221444142342  
 
 ## Install
