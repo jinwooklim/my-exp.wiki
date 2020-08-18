@@ -18,10 +18,10 @@ https://gist.github.com/tonylambiris/d9b37f224b166a823eb8115911114019
 출처 : https://blog.naver.com/hdh7485/221444142342  
 
 ## Install
-1. `sudo apt install chrome-remote-desktop`  
-   or  
-2. `wget https://dl.google.com/linux/direct/chrome-remote-desktop_current_amd64.deb`  
-   `sudo dpkg -i ~/Downloads/chrome-remote-desktop_current_amd64.deb`  
+1. ~~`sudo apt install chrome-remote-desktop`~~  
+   ~~or~~  
+2. ~~`wget https://dl.google.com/linux/direct/chrome-remote-desktop_current_amd64.deb`~~  
+   ~~`sudo dpkg -i ~/Downloads/chrome-remote-desktop_current_amd64.deb`~~  
 
 ## Add remote group
 3. `sudo usermod -a -G chrome-remote-desktop $USER`  
