@@ -10,7 +10,7 @@ https://nuggy875.tistory.com/63
 
 ## 1. "-D_GLIBCXX_USE_CXX11_ABI=0" flag.
 
-*The official TensorFlow packages are built with GCC 4 and use the older ABI. For GCC 5 and later, make your build compatible with the older ABI using: –cxxopt=”-D_GLIBCXX_USE_CXX11_ABI=0”. ABI compatibility ensures that custom ops built against the official TensorFlow package continue to work with the GCC 5 built package*
+> *The official TensorFlow packages are built with GCC 4 and use the older ABI. For GCC 5 and later, make your build compatible with the older ABI using: –cxxopt=”-D_GLIBCXX_USE_CXX11_ABI=0”. ABI compatibility ensures that custom ops built against the official TensorFlow package continue to work with the GCC 5 built package*
 
 
 
