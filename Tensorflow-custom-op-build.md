@@ -6,6 +6,8 @@ http://litaotju.github.io/c++/2019/02/24/Why-we-need-D_GLIBCXX_USE_CXX11_ABI=0/
 
 https://nuggy875.tistory.com/63
 
+https://medium.com/@patrickorcl/compile-with-nvcc-3566fbdfdbf
+
 
 
 ## 1. "-D_GLIBCXX_USE_CXX11_ABI=0" flag.
