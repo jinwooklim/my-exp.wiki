@@ -1,4 +1,6 @@
-참조 : https://www.reddit.com/r/learnpython/comments/729u0t/module_not_found_error_when_trying_to_run_from_cmd/
+참조 :   
+https://www.reddit.com/r/learnpython/comments/729u0t/module_not_found_error_when_trying_to_run_from_cmd/  
+https://stackoverflow.com/questions/22241420/execution-of-python-code-with-m-option-or-not  
 
 ## Qustion
 
