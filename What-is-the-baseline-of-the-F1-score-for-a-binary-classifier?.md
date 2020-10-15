@@ -20,7 +20,7 @@ The problem with b) and c) is that the F1 score will vary wildly in very unbalan
 
 ## Answer
 
-echnically, you can choose whatever fits your needs as a baseline. Its simply a lower bound on performance for model evaluation. When the baseline is defined as a dummy predictor, a learned model is of course expected to outperform it, otherwise you know something is wrong with the learning pipeline.
+Technically, you can choose whatever fits your needs as a baseline. Its simply a lower bound on performance for model evaluation. When the baseline is defined as a dummy predictor, a learned model is of course expected to outperform it, otherwise you know something is wrong with the learning pipeline.
 
 > Let's assume that we have marginal probabilities 
 > $$
@@ -34,7 +34,7 @@ echnically, you can choose whatever fits your needs as a baseline. Its simply a 
 
 You proposed 3 dummy predictors and here are the F1-scores:
 
-- **Always true**: The precision simplifies to rr and the recall is obviously 1. Thus, F1-score is 
+- **Always true**: The precision simplifies to **r** and the recall is obviously 1. Thus, F1-score is 
   $$
   2r/(r+1)
   $$
