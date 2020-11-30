@@ -35,8 +35,8 @@ https://popcorn16.tistory.com/56
 
 5. ```bash
    $ rbenv versions
-   system
-   * 2.6.4 (set by /Users/idong-uk/Documents/git/jojoldu.github.io/.ruby-version)
+   * system (set by /Users/jinwooklim/.rbenv/version)
+     2.6.6
    ```
 
 6. ```bash
@@ -44,10 +44,16 @@ https://popcorn16.tistory.com/56
    ```
 
 7. ```bash
+   $ rbenv versions
+     system
+   * 2.6.6 (set by /Users/jinwooklim/.rbenv/version)
+   ```
+
+8. ```bash
    $ open ~/.zshrc
    ```
 
-8. .zshrc에 아래 내용 추가
+9. .zshrc에 아래 내용 추가
 
    ```bash
    [[ -d ~/.rbenv  ]] && \
@@ -55,20 +61,23 @@ https://popcorn16.tistory.com/56
      eval "$(rbenv init -)"
    ```
 
-9. ```bash
-   $ source ~/.zshrc
-   ```
-
 10. ```bash
-    $ gem install bundler jekyll
+    $ source ~/.zshrc
     ```
 
-11. My.github.io 폴더로 이동
-
-12. ```bash
-    $ bundle  
+11. ```
+    gem install bundler jekyll
     ```
+
+12. My.github.io 폴더로 이동
 
 13. ```bash
-    bundle exec jekyll serve  
+    $ bundle
     ```
+
+14. ```bash
+    $ bundle exec jekyll serve
+    ```
+
+
+
