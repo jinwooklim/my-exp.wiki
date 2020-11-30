@@ -1,3 +1,7 @@
+macOS가 전반적으로 zsh를 쓰면서 설정하는게 조금 바뀌었더라, 따라서 뛰어나신 분들의 글을 보고 하나로 모았다.
+
+
+
 ### Reference
 
 https://jojoldu.tistory.com/288
@@ -20,6 +24,7 @@ https://popcorn16.tistory.com/56
 3. ```bash
    $ rbenv install -l
    ...
+   2.6.6
    ...
    ...
    ```
@@ -42,7 +47,7 @@ https://popcorn16.tistory.com/56
    $ open ~/.zshrc
    ```
 
-8. 추가
+8. .zshrc에 아래 내용 추가
 
    ```bash
    [[ -d ~/.rbenv  ]] && \
@@ -67,4 +72,3 @@ https://popcorn16.tistory.com/56
 13. ```bash
     bundle exec jekyll serve  
     ```
-
