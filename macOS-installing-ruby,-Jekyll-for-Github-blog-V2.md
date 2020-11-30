@@ -4,7 +4,7 @@ macOS가 전반적으로 zsh를 쓰면서 설정하는게 조금 바뀌었더라
 
 ### Reference
 
-https://jojoldu.tistory.com/288  
+https://jojoldu.tistory.com/288
 https://popcorn16.tistory.com/56
 
 
@@ -65,8 +65,8 @@ https://popcorn16.tistory.com/56
     $ source ~/.zshrc
     ```
 
-11. ```
-    gem install bundler jekyll
+11. ```bash
+    $ gem install bundler jekyll
     ```
 
 12. My.github.io 폴더로 이동
