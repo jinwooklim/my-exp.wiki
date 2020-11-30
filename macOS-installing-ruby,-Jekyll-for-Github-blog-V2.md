@@ -56,6 +56,8 @@ https://popcorn16.tistory.com/56
 9. .zshrc에 아래 내용 추가
 
    ```bash
+   ...
+   ...
    [[ -d ~/.rbenv  ]] && \
      export PATH=${HOME}/.rbenv/bin:${PATH} && \
      eval "$(rbenv init -)"
