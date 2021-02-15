@@ -68,6 +68,9 @@
 
 `$ cat /usr/include/cudnn.h | grep -E "CUDNN_MAJOR|CUDNN_MINOR|CUDNN_PATCHLEVEL"`
 
+CUDNN 8.x 부터 변경되었다  
+`$ cat /usr/include/cudnn_version.h | grep -E "CUDNN_MAJOR|CUDNN_MINOR|CUDNN_PATCHLEVEL"`
+
 > \#define CUDNN_MAJOR 7
 >
 > #define CUDNN_MINOR 5
