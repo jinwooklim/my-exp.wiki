@@ -1,3 +1,7 @@
+작성일 : 2021.03.03  
+Version : chrome-remote-desktop/stable,now 89.0.4389.45 amd64  
+--  
+
 1. /opt/google/chrome-remote-desktop/chrome-remote-desktop --stop
 
 2. sudo cp /opt/google/chrome-remote-desktop/chrome-remote-desktop /opt/google/chrome-remote-desktop/chrome-remote-desktop.orig
