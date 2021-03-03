@@ -1,3 +1,6 @@
+참조 :  
+https://medium.com/@vsimon/how-to-install-chrome-remote-desktop-on-ubuntu-18-04-52d99980d83e  
+
 # * Problem & Solution  
 
 1. Chrome Remote Desktop을 Ubuntu 환경에서 사용할 경우, 세션이 여러 개 열리게 된다. 따라서, 기존에 작업 중인 것을 확인 할 수 없다.  
