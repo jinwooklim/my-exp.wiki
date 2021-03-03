@@ -1,5 +1,6 @@
 작성일 : 2021.03.03  
 Version : chrome-remote-desktop/stable,now 89.0.4389.45 amd64  
+--
 
 ```
 #!/usr/bin/python3
