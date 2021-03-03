@@ -1,10 +1,13 @@
-# * Problem & Solution
+참조 : https://medium.com/@vsimon/how-to-install-chrome-remote-desktop-on-ubuntu-18-04-52d99980d83e  
+
+# * Problem & Solution  
 
 1. Chrome Remote Desktop을 Ubuntu 환경에서 사용할 경우, 세션이 여러 개 열리게 된다. 따라서, 기존에 작업 중인 것을 확인 할 수 없다.  
 2. 아래, 2가지 버전이 있으나. 현재 최신 버전의 Chrome Remote Desktop 85.x 에서는 동작이 되지 않는다. (83.x 까지만 동작 가능 확인 함), 이유는 python 2.7에서의 솔루션이 python 3.x으로 와서 되지 않는 것 같다.
 3. 83.x 를 다운 받는 링크 : [http://deb.rug.nl/ppa/mirror/dl.google.com/linux/chrome-remote-desktop/deb/pool/main/c/chrome-remote-desktop/chrome-remote-desktop_83.0.4103.2_amd64.deb](http://deb.rug.nl/ppa/mirror/dl.google.com/linux/chrome-remote-desktop/deb/pool/main/c/chrome-remote-desktop/chrome-remote-desktop_83.0.4103.2_amd64.deb)
 4. 위를 설치 하는 커맨드.
 
+- `wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb`
 - `sudo dpkg -i chrome-remote-desktop_83.0.4103.2_amd64.deb`  
 - `sudo apt-get -f install`  
 - 다시 한번, `sudo dpkg -i chrome-remote-desktop_83.0.4103.2_amd64.deb` 
