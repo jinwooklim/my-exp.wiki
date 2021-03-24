@@ -13,7 +13,8 @@ Version : chrome-remote-desktop/stable,now 89.0.4389.45 amd64
 DEFAULT_SIZES="1920x1080"
 ...
 
-FIRST_X_DISPLAY_NUMBER = 1
+FIRST_X_DISPLAY_NUMBER = 0 
+# or FIRST_X_DISPLAY_NUMBER = 1
 ...
 
 #while os.path.exists(X_LOCK_FILE_TEMPLATE % display):
