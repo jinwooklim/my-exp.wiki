@@ -1,5 +1,6 @@
 driver install 까지만 하고, cuda, cudnn 은 가상환경 방법들을 사용하는게 좋습니다
 --
+https://docs.nvidia.com/datacenter/tesla/tesla-installation-notes/index.html#ubuntu-lts
 
 https://askubuntu.com/questions/1292120/is-there-a-ppa-for-having-nvidia-cuda-toolkit-with-the-latest-cuda-11-1-for-ub  
 
