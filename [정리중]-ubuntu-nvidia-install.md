@@ -5,6 +5,8 @@ https://docs.nvidia.com/datacenter/tesla/tesla-installation-notes/index.html#ubu
 
 https://levelup.gitconnected.com/install-the-cuda-driver-and-toolkit-on-linux-3494a4436d6
 
+https://hiseon.me/linux/ubuntu/install_nvidia_driver/
+
 https://askubuntu.com/questions/1292120/is-there-a-ppa-for-having-nvidia-cuda-toolkit-with-the-latest-cuda-11-1-for-ub  
 
 https://forums.developer.nvidia.com/t/installed-cuda-10-0-on-ubuntu-18-04-with-deb-file-nvidia-smi-couldnt-communicate-with-nvidia-driver/80788/2
