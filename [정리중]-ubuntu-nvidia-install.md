@@ -1,5 +1,4 @@
-driver install 까지만 하고, cuda, cudnn 은 가상환경 방법들을 사용하는게 좋습니다
---
+## Reference  
 
 https://docs.nvidia.com/datacenter/tesla/tesla-installation-notes/index.html#ubuntu-lts
 
@@ -28,6 +27,8 @@ https://forums.developer.nvidia.com/t/installed-cuda-10-0-on-ubuntu-18-04-with-d
 
    
 
+
+
 2. **Install driver**
 
    * 1.1 : auto install
@@ -48,6 +49,10 @@ https://forums.developer.nvidia.com/t/installed-cuda-10-0-on-ubuntu-18-04-with-d
      sudo reboot
      nvidia-smi
      ```
+
+   @ Driver install 까지만 하고, nvidia-docker, conda 등 가상환경 방법들을 사용하는게 좋습니다
+
+   
 
 3. **Get NVIDIA public key**
 
