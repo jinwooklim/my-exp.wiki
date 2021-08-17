@@ -19,23 +19,17 @@ errCode ~~~ 를 수정하면 될 것 같다. (안해봄)
 2. ".vscode/sftp.json" 생성됨
 3. 아래처럼 작성  
 {
-    "name": "Workstation 2",
+    "name": "Workstation",
     "host": "192.168.0.9",
     "protocol": "sftp",
     "port": 8023,
     "username": "user",
-    "password": "aicd123!",
-    "remotePath": "/home/user/workspaces/aiden/projects/video-anomaly-detection",
+    "password": "blablabla",
+    "remotePath": "/home/user/workspaces/aaa/bbb/ccc",
     "ignore": [
         ".vscode",
         ".git",
-        ".DS_Store",
-        "_debug",
-        "_demo",
-        "_pretrained_backbones",
-        "_tmp",
-        ".idea",
-        "release"
+        ".DS_Store"
     ],
     "uploadOnSave": false
 }
