@@ -18,6 +18,7 @@ errCode ~~~ 를 수정하면 될 것 같다. (안해봄)
 1. sftp
 2. ".vscode/sftp.json" 생성됨
 3. 아래처럼 작성  
+```json
 {
     "name": "Workstation",
     "host": "192.168.0.9",
@@ -33,4 +34,7 @@ errCode ~~~ 를 수정하면 될 것 같다. (안해봄)
     ],
     "uploadOnSave": false
 }
+```
+
+
 4. F1 -> SFTP -> List All 에서 선택 & Enter
