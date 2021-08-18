@@ -1,3 +1,4 @@
+```json
 {
     "workbench.colorTheme": "Monokai",
     "workbench.iconTheme": "material-icon-theme",
@@ -14,3 +15,5 @@
     "python.linting.lintOnSave": true,
     "editor.formatOnSave": true
 }
+```
+
