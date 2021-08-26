@@ -30,3 +30,9 @@ Reference : [https://www.gnome-look.org/p/1403328/](https://www.gnome-look.org/p
 - Background
 - Lock Screen 
 
+## 5. Command
+```
+./install.sh -c dark -c light --nautilus-style mojave --monterey
+# gdm needs sudo
+sudo ./tweaks.sh --dash-to-dock -c light --gdm --background blank
+```
