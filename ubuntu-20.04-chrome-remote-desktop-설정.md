@@ -6,8 +6,9 @@
 ## Version : chrome-remote-desktop/now 93.0.4577.16 amd64
 
 1. **chrome remote desktop 설치**  
-   chrome 에서 "chrome remote desktop" 을 검색한 후 관련 확장 프로그램을 깔고 GUI 형태로 안내되는 방식으로 설치함.
-   만약 그 중에 "알 수 없는 오류" 와 같은 문제가 발생한다면.
+   chrome 에서 "chrome remote desktop" 을 검색한 후 관련 확장 프로그램을 깔고 GUI 형태로 안내되는 방식으로 설치함.  
+   만약 그 중에 "알 수 없는 오류" 와 같은 문제가 발생한다면.  
+   아래의 커맨드를 이용해보자
 
    ```bash
    # 1. Remove CRD
