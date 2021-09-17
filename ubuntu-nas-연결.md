@@ -17,4 +17,4 @@
 
 1. `vim /etc/fstab`
 2. 파일 맨 아래에 적기
-   //xxx.xxx.xxx.x/[폴더이름] [마운트할폴더] user=[user이름],pass=[PW],rw,vers=1.0
+   //xxx.xxx.xxx.x/[폴더이름] [마운트할폴더] cifs user=[user이름],pass=[PW],rw,vers=1.0 0 0
