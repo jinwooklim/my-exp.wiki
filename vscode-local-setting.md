@@ -1,4 +1,4 @@
-settings.json  
+.vscode/settings.json  
 ```
 {
     "workbench.colorCustomizations": {
@@ -27,7 +27,7 @@ settings.json
 ```
   
   
-sftp.json  
+.vscode/sftp.json  
 ```
 {
     "name": "Workstation",
