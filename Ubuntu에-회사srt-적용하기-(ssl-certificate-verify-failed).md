@@ -1,4 +1,5 @@
-Reference  
+Reference :  
+Ubuntu에서 ssl certificate verify failed 에러시 설정 (인증서 등록)  
 https://nillk.github.io/2016/07/15/Ubuntu-ssl-certificate-verify-failed/  
 
 1. /usr/share/ca-certificates 위치에 인증서를 위한 폴더를 하나 만들기  
