@@ -25,7 +25,14 @@ sudo update-ca-certificates
 
 ## certificate snap이 동작하지 않을때  
 Reference :  
-https://forum.snapcraft.io/t/solved-cant-install-snaps-ubuntucore16-x509-certificate-has-expired/13470  
+https://forum.snapcraft.io/t/solved-cant-install-snaps-ubuntucore16-x509-certificate-has-expired/13470 
+
+에러명 :  
+`
+error: cannot refresh: Post https://api.snapcraft.io/v2/snaps/refresh: x509:
+       certificate has expired or is not yet valid
+`
+ 
 1. snapd 서비스 재시작  
 `
 sudo systemctl restart snapd
