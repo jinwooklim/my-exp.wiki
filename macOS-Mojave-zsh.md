@@ -17,6 +17,8 @@ sudo vim /etc/shells
 
 2. oh-my-zsh 설치
 ```
-# wget curl 설치 brew install curl  
-# oh-my-zsh 설치 sh -c "$(curl -fsSL https://raw.githubusercontent.com/robbyrussell/oh-my-zsh/master/tools/install.sh)"
+# wget curl 설치  
+brew install curl  
+# oh-my-zsh 설치  
+sh -c "$(curl -fsSL https://raw.githubusercontent.com/robbyrussell/oh-my-zsh/master/tools/install.sh)"
 ```
