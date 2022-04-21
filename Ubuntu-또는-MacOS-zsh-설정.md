@@ -17,6 +17,7 @@ sh -c "$(wget https://raw.githubusercontent.com/robbyrussell/oh-my-zsh/master/to
 ```
 vim ~/.zshrc
 ...
+...
 ZSH_THEME="agnoster"
 ```
 ## Terminal 폰트 변경
@@ -40,6 +41,9 @@ git clone https://github.com/zsh-users/zsh-autosuggestions ${ZSH_CUSTOM:-~/.oh-m
 
 ### plugin에 플러그인 등록
 ```
+vim ~/.zshrc
+...
+...
 plugins=(
 git
 zsh-autosuggestions
@@ -49,9 +53,43 @@ zsh-syntax-highlighting
 
 ## 컴퓨터이름 제거
 ```
+vim ~/.zshrc
+...
+...
+# Remove Computer name
 prompt_context() { 
 	if [[ "$USER" != "$DEFAULT_USER" || -n "$SSH_CLIENT" ]]; then 
     	prompt_segment black default "%(!.%{%F{yellow}%}.)$USER" 
     fi 
 }
+```
+
+## ubuntu "nautilus" 을 "open" 으로 치환
+```
+vim ~/.zshrc
+...
+...
+# alias open = nautilus
+alias open="nautilus"
+```
+
+## miniconda zsh 등록
+```
+vim ~/.zshrc
+...
+...
+# >>> conda initialize >>>
+# !! Contents within this block are managed by 'conda init' !!
+__conda_setup="$('/home/mobis/miniconda3/bin/conda' 'shell.bash' 'hook' 2> /dev/null)"
+if [ $? -eq 0 ]; then
+    eval "$__conda_setup"
+else
+    if [ -f "/home/mobis/miniconda3/etc/profile.d/conda.sh" ]; then
+        . "/home/mobis/miniconda3/etc/profile.d/conda.sh"
+    else
+        export PATH="/home/mobis/miniconda3/bin:$PATH"
+    fi
+fi
+unset __conda_setup
+# <<< conda initialize <<<
 ```
