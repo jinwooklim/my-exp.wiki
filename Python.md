@@ -25,3 +25,37 @@ For variant 'user', will try loading '/Users/jpeak/.pip/pip.conf'
 For variant 'user', will try loading '/Users/jpeak/.config/pip/pip.conf'
 For variant 'site', will try loading '/usr/local/Cellar/python/3.7.4/Frameworks/Python.framework/Versions/3.7/pip.conf'
 ```
+
+# pre-commit 등록해서 사용하기
+**설치**
+```
+pip install pre-commit
+pre-commit install
+```
+
+**.pre-commit-config.yaml**
+```
+repos:
+  - repo: https://github.com/psf/black
+    rev: stable
+    hooks:
+      - id: black
+        name: Python Linting
+```
+
+**pyproject.toml**
+```
+[tool.black]
+line-length = 120
+include = ‘\.pyi?$’
+exclude = '''
+/(
+  \.toml
+  |\.sh
+  |\.git
+  |\.ini
+  |Dockerfile
+  |Jenkinfile
+)/
+'''
+```
