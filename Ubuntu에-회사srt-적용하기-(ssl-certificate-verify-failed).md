@@ -17,6 +17,7 @@ sudo cp foo.crt /usr/share/ca-certificates/extra/foo.crt
 `
 sudo dpkg-reconfigure ca-certificates  
 `  
+spacebar로 * 추가하고 enter로 완료  
 또는  
 `
 sudo update-ca-certificates
