@@ -42,3 +42,13 @@ sudo systemctl restart snapd
 ## Chrome 인증서 설치  
 1. 설정 - 인증서 관리 - 서버 - 가져오기  
 2. 인증기관 - org-hyundai - mobis.local - 수정 - 웹사이트를 식별하기 위해 이 인증서 신뢰  
+
+
+## pip global setting
+```
+[global]
+cert = /foo/boo/name.crt
+trusted-host = pypi.python.org
+               pypi.org
+               files.pythonhosted.org
+```
